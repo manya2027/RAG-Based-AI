@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# large / generated data
+data/videos/
+data/audios/
+data/*.joblib
